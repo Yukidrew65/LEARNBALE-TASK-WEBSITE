@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodieland - Contact Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">Foodieland.</a>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="#">Recipes</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="#">About us</a>
+      </nav>
+      <div class="nav-social">
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+      </div>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <h1>Contact us</h1>
+      <div class="contact-card">
+        <div class="contact-image">
+          <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=400&h=500&fit=crop" alt="Chef giving thumbs up">
+        </div>
+        <form class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Enter your name...">
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="Your email address...">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Enter subject...">
+            </div>
+            <div class="form-group">
+              <label for="enquiry">Enquiry Type</label>
+              <select id="enquiry">
+                <option value="" disabled selected>Select one</option>
+                <option value="advertising">Advertising</option>
+                <option value="partnership">Partnership</option>
+                <option value="general">General Inquiry</option>
+                <option value="support">Support</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group full-width">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Enter your message..."></textarea>
+            </div>
+          </div>
+          <div class="form-submit">
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-card">
+        <img class="newsletter-decor left" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&h=200&fit=crop" alt="" style="border-radius:12px;">
+        <img class="newsletter-decor right" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&h=200&fit=crop" alt="" style="border-radius:12px;">
+        <h2>Deliciousness to your inbox</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address...">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Check out the delicious recipe -->
+  <section class="recipe-row">
+    <div class="container">
+      <h2 class="section-title">Check out the delicious recipe</h2>
+      <div class="recipe-row-grid">
+        <a href="#" class="recipe-row-card">
+          <div class="recipe-row-card-img">
+            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=300&h=200&fit=crop" alt="Tropical Fruit Salad">
+          </div>
+          <h4>Mixed Tropical Fruit Salad with Superfood Boosts</h4>
+          <div class="recipe-row-card-meta">
+            <span>&#9201; 25 Minutes</span>
+            <span>&#127860; Healthy</span>
+          </div>
+        </a>
+        <a href="#" class="recipe-row-card">
+          <div class="recipe-row-card-img">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=300&h=200&fit=crop" alt="Cheeseburger">
+          </div>
+          <h4>Big and Juicy Wagyu Beef Cheeseburger</h4>
+          <div class="recipe-row-card-meta">
+            <span>&#9201; 30 Minutes</span>
+            <span>&#127860; Snack</span>
+          </div>
+        </a>
+        <a href="#" class="recipe-row-card">
+          <div class="recipe-row-card-img">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=300&h=200&fit=crop" alt="Fried Rice">
+          </div>
+          <h4>Healthy Japanese Fried Rice with Asparagus</h4>
+          <div class="recipe-row-card-meta">
+            <span>&#9201; 30 Minutes</span>
+            <span>&#127860; Healthy</span>
+          </div>
+        </a>
+        <a href="#" class="recipe-row-card">
+          <div class="recipe-row-card-img">
+            <img src="https://images.unsplash.com/photo-1504544750208-dc0358e63f7f?w=300&h=200&fit=crop" alt="Taco">
+          </div>
+          <h4>Cauliflower Walnut Vegetarian Taco Meat</h4>
+          <div class="recipe-row-card-meta">
+            <span>&#9201; 30 Minutes</span>
+            <span>&#127860; Eastern</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">Foodieland.</a>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">Recipes</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+          <a href="#">About us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2020 Flowbase. Powered by <a href="#">Webflow</a></span>
+        <span>Recipes &middot; Blog &middot; Contact &middot; About us</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

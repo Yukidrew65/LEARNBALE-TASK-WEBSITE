@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodieland - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Foodieland.</a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="#">Recipes</a>
+        <a href="pages/blog.html">Blog</a>
+        <a href="pages/contact.html">Contact</a>
+        <a href="#">About us</a>
+      </nav>
+      <div class="nav-social">
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+      </div>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            Hot Recipes
+          </div>
+          <h1>Spicy delicious chicken wings</h1>
+          <div class="hero-meta">
+            <div class="hero-author">
+              <img src="https://ui-avatars.com/api/?name=John+Smith&background=e2e8f0&color=334155&size=80" alt="John Smith">
+              <span>John Smith</span>
+            </div>
+            <div class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              15 March 2022
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a href="#" class="btn-primary">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Watch Video
+            </a>
+            <a href="#" class="btn-outline">View Full Recipe</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero-chicken-wings.jpg" alt="Spicy chicken wings">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <div class="container">
+      <h2>Categories</h2>
+      <div class="categories-grid">
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=160&h=160&fit=crop" alt="Breakfast">
+          <span>Breakfast</span>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=160&h=160&fit=crop" alt="Vegan">
+          <span>Vegan</span>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=160&h=160&fit=crop" alt="Meat">
+          <span>Meat</span>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=160&h=160&fit=crop" alt="Dessert">
+          <span>Dessert</span>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=160&h=160&fit=crop" alt="Lunch">
+          <span>Lunch</span>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1464195244916-405fa0a82545?w=160&h=160&fit=crop" alt="Chocolate">
+          <span>Chocolate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simple and Tasty Recipes -->
+  <section class="recipes-section">
+    <div class="container">
+      <h2 class="section-title">Simple and tasty recipes</h2>
+      <p class="section-subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      <div class="recipes-grid">
+        <a href="#" class="recipe-card">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=400&h=300&fit=crop" alt="Wagyu Beef Cheeseburger">
+            <span class="recipe-card-fav">&#9825;</span>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Big and Juicy Wagyu Beef Cheeseburger</h3>
+            <div class="recipe-card-meta">
+              <span>&#9201; 30 Minutes</span>
+              <span>&#127860; Snack</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="recipe-card">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=400&h=300&fit=crop" alt="Roasted Salmon">
+            <span class="recipe-card-fav">&#9825;</span>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Fresh Lime Roasted Salmon with Ginger Sauce</h3>
+            <div class="recipe-card-meta">
+              <span>&#9201; 30 Minutes</span>
+              <span>&#127860; Fish</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="recipe-card">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=400&h=300&fit=crop" alt="Oatmeal Pancake">
+            <span class="recipe-card-fav">&#9825;</span>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Strawberry Oatmeal Pancake with Honey</h3>
+            <div class="recipe-card-meta">
+              <span>&#9201; 30 Minutes</span>
+              <span>&#127860; Breakfast</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="recipe-card">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?w=400&h=300&fit=crop" alt="Mixed Salad">
+            <span class="recipe-card-fav">&#9825;</span>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Fresh and Healthy Mixed Mayonnaise Salad</h3>
+            <div class="recipe-card-meta">
+              <span>&#9201; 30 Minutes</span>
+              <span>&#127860; Healthy</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="recipe-card">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Layer Cake">
+            <span class="recipe-card-fav">&#9825;</span>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Chocolate Blueberry Layer Cake with Cream</h3>
+            <div class="recipe-card-meta">
+              <span>&#9201; 30 Minutes</span>
+              <span>&#127860; Snack</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="recipe-card">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?w=400&h=300&fit=crop" alt="Roasted Turkey">
+            <span class="recipe-card-fav">&#9825;</span>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Savory Herb Roasted Turkey and Vegetables</h3>
+            <div class="recipe-card-meta">
+              <span>&#9201; 30 Minutes</span>
+              <span>&#127860; Meat</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="recipe-card">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?w=400&h=300&fit=crop" alt="Fried Rice">
+            <span class="recipe-card-fav">&#9825;</span>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Healthy Japanese Fried Rice with Asparagus</h3>
+            <div class="recipe-card-meta">
+              <span>&#9201; 30 Minutes</span>
+              <span>&#127860; Healthy</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="recipe-card">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1613514785940-daed07799d9b?w=400&h=300&fit=crop" alt="Taco Meat">
+            <span class="recipe-card-fav">&#9825;</span>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Cauliflower Walnut Vegetarian Taco Meat</h3>
+            <div class="recipe-card-meta">
+              <span>&#9201; 30 Minutes</span>
+              <span>&#127860; Eastern</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="recipe-card">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1547592166-4deac92dfb27?w=400&h=300&fit=crop" alt="Vegetable Soup">
+            <span class="recipe-card-fav">&#9825;</span>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Rainbow Vegetable Soup with Herbs and Spices</h3>
+            <div class="recipe-card-meta">
+              <span>&#9201; 30 Minutes</span>
+              <span>&#127860; Healthy</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Everyone Can Be a Chef -->
+  <section class="chef-section">
+    <div class="container">
+      <div class="chef-card">
+        <div class="chef-image">
+          <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=500&h=600&fit=crop" alt="Chef">
+        </div>
+        <div class="chef-content">
+          <h2>Everyone can be a chef in their own kitchen</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+          <a href="#" class="btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Section -->
+  <section class="instagram-section">
+    <div class="container">
+      <h2 class="section-title">Check out @foodieland on Instagram</h2>
+      <p class="section-subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+      <div class="instagram-grid">
+        <div class="instagram-item">
+          <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?w=300&h=300&fit=crop" alt="Instagram post">
+        </div>
+        <div class="instagram-item">
+          <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?w=300&h=300&fit=crop" alt="Instagram post">
+        </div>
+        <div class="instagram-item">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=300&h=300&fit=crop" alt="Instagram post">
+        </div>
+        <div class="instagram-item">
+          <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=300&h=300&fit=crop" alt="Instagram post">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Try This Delicious Recipe -->
+  <section class="recipe-row">
+    <div class="container">
+      <h2 class="section-title">Try this delicious recipe to make your day</h2>
+      <p class="section-subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <div class="recipe-row-grid">
+        <a href="#" class="recipe-row-card">
+          <div class="recipe-row-card-img">
+            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=300&h=200&fit=crop" alt="Tropical Fruit Salad">
+          </div>
+          <h4>Mixed Tropical Fruit Salad with Superfood Boosts</h4>
+          <div class="recipe-row-card-meta">
+            <span>&#9201; 25 Minutes</span>
+            <span>&#127860; Healthy</span>
+          </div>
+        </a>
+        <a href="#" class="recipe-row-card">
+          <div class="recipe-row-card-img">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=300&h=200&fit=crop" alt="Cheeseburger">
+          </div>
+          <h4>Big and Juicy Wagyu Beef Cheeseburger</h4>
+          <div class="recipe-row-card-meta">
+            <span>&#9201; 30 Minutes</span>
+            <span>&#127860; Snack</span>
+          </div>
+        </a>
+        <a href="#" class="recipe-row-card">
+          <div class="recipe-row-card-img">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=300&h=200&fit=crop" alt="Fried Rice">
+          </div>
+          <h4>Healthy Japanese Fried Rice with Asparagus</h4>
+          <div class="recipe-row-card-meta">
+            <span>&#9201; 30 Minutes</span>
+            <span>&#127860; Healthy</span>
+          </div>
+        </a>
+        <a href="#" class="recipe-row-card">
+          <div class="recipe-row-card-img">
+            <img src="https://images.unsplash.com/photo-1504544750208-dc0358e63f7f?w=300&h=200&fit=crop" alt="Taco">
+          </div>
+          <h4>Cauliflower Walnut Vegetarian Taco Meat</h4>
+          <div class="recipe-row-card-meta">
+            <span>&#9201; 30 Minutes</span>
+            <span>&#127860; Eastern</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-card">
+        <img class="newsletter-decor left" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&h=200&fit=crop" alt="" style="border-radius:12px;">
+        <img class="newsletter-decor right" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&h=200&fit=crop" alt="" style="border-radius:12px;">
+        <h2>Deliciousness to your inbox</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address...">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <a href="#" class="arrow">&lsaquo;</a>
+    <span class="active">1</span>
+    <a href="#">2</a>
+    <a href="#">3</a>
+    <a href="#" class="arrow">&rsaquo;</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Foodieland.</a>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">Recipes</a>
+          <a href="pages/blog.html">Blog</a>
+          <a href="pages/contact.html">Contact</a>
+          <a href="#">About us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2020 Flowbase. Powered by <a href="#">Webflow</a></span>
+        <span>Recipes &middot; Blog &middot; Contact &middot; About us</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
